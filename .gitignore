@@ -1,5 +1,4 @@
-@"
-bin/
+﻿bin/
 out/
 **/bin/
 **/out/
@@ -10,4 +9,3 @@ out/
 .project
 .settings/
 *.class
-"@ | Set-Content .gitignore
