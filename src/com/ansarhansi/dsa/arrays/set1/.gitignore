@@ -3,7 +3,11 @@ bin/
 out/
 **/bin/
 **/out/
-*.class
-*.iml
 .idea/
+**/.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.class
 "@ | Set-Content .gitignore
