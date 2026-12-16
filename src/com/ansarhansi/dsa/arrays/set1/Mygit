@@ -1,0 +1,9 @@
+Step 1: Check changed files
+git status
+
+Step 2: Add and commit
+git add .
+git commit -m "Added new array problems"
+
+Step 3: Push
+git push

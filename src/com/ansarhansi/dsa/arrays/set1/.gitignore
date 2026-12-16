@@ -1,0 +1,9 @@
+@"
+bin/
+out/
+**/bin/
+**/out/
+*.class
+*.iml
+.idea/
+"@ | Set-Content .gitignore
