@@ -1,4 +1,4 @@
-package com.ansarhansi.dsa.arrays;
+package com.ansarhansi.dsa.arrays.set2;
 
 public class Leader_Element {
     public static void main(String[] args) {
