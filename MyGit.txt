@@ -1,0 +1,7 @@
+git add .
+
+git status
+
+git commit -m "Add array programs - Set 2"
+
+git push origin main
